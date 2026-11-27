@@ -17,7 +17,7 @@
   - 功能更加强大、稳定！
   - 支持长时间运行
   - 持续更新迭代
-  - 微信版本：4.1.12.26
+  - 微信版本：4.2.1.9
 
 > <span style="color: red">功能区别请打开《接口使用文档》进行查看</span>
 
@@ -432,7 +432,7 @@ class WeChatPYApi(builtins.object)
  |      :return: True:成功 False:失败
  |  
  |  start_wx(self, path=None)
- |      启动微信，目前支持微信版本：V-4.1.12.26
+ |      启动微信，目前支持微信版本：V-4.2.1.9
  |      :param path: 保存登录二维码的绝对路径
  |      :return: (errno:状态码，errmsg:说明)
  |  
